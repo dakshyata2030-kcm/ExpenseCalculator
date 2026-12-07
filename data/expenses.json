@@ -1,0 +1,50 @@
+{
+  "budget": 9000.0,
+  "currency": "Rs.",
+  "theme": "light",
+  "expenses": [
+    {
+      "date": "2026-11-23",
+      "category": "Food",
+      "amount": 450.0,
+      "note": "Restaurant"
+    },
+    {
+      "date": "2026-11-23",
+      "category": "Transport",
+      "amount": 230.0,
+      "note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "category": "Shopping",
+      "amount": 5100.0,
+      "note": "at Salt"
+    },
+    {
+      "date": "2026-11-23",
+      "category": "Fun",
+      "amount": 3200.0,
+      "note": "at Oops"
+    },
+    {
+      "date": "2026-11-23",
+      "category": "Food",
+      "amount": 65.0,
+      "note": "KCM cafe"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "Food",
+      "amount": 9000.0,
+      "note": ""
+    }
+  ],
+  "user": {
+    "name": "Dakshyata Shrestha",
+    "phone": "9869605237",
+    "email": "dakshyata2030@kcm.edu.np",
+    "city": "Bhaisepati, Lalitpur",
+    "profession": "Student"
+  }
+}

@@ -1,0 +1,5 @@
+[project]
+name = "expense-tracker"
+version = "1.0.0"
+description = "Expense tracker"
+dependencies = ["flet"]
